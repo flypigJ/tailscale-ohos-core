@@ -47,4 +47,4 @@ This repository owns the adaptation and bridge; Tailscale's source remains an in
 
 ## License and attribution
 
-The bridge is BSD-3-Clause. Tailscale and other dependencies retain their own notices. See [NOTICE.md](NOTICE.md). This community project is not affiliated with or endorsed by Tailscale or Huawei. Commercial SDKs, credentials and provisioning profiles are not distributed here.
+Original material solely owned by flypigJ is licensed under [MITNC-1.0](LICENSE). Other contributors’ existing [BSD-3-Clause](LICENSE-BSD-3-Clause) grants remain in effect. Tailscale and other dependencies retain their own notices. See [NOTICE.md](NOTICE.md). This community project is not affiliated with or endorsed by Tailscale or Huawei. Commercial SDKs, credentials and provisioning profiles are not distributed here.
